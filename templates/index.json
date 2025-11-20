@@ -1,0 +1,272 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Handcrafted products",
+            "heading_size": "hxl"
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "padding_top": 40,
+        "padding_bottom": 60
+      }
+    },
+    "featured-product": {
+      "type": "featured-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Enter a description of your featured product. Make sure to mention what makes it special, and what sets it apart from the competition.",
+            "text_style": "subtitle"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "text",
+        "variant_picker",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "product": "",
+        "color_scheme": "scheme-1",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 32,
+        "padding_bottom": 48
+      }
+    },
+    "animated_slider_PpVrcn": {
+      "type": "animated-slider",
+      "blocks": {
+        "slide_kepiYd": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 1",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        },
+        "slide_nw9Ewn": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 2",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        },
+        "slide_ggtbyG": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 3",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        },
+        "slide_bQe6kx": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 4",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        },
+        "slide_rfPLnL": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 5",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        },
+        "slide_MQ8ghT": {
+          "type": "slide",
+          "settings": {
+            "title": "Slide text 6",
+            "background_color": "#5b67f2",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "slide_kepiYd",
+        "slide_nw9Ewn",
+        "slide_ggtbyG",
+        "slide_bQe6kx",
+        "slide_rfPLnL",
+        "slide_MQ8ghT"
+      ],
+      "name": "Example Section",
+      "settings": {
+        "heading": "Welcome to Our Store",
+        "text": "This is a simple example section. You can edit this text in the theme editor."
+      }
+    },
+    "image-banner": {
+      "type": "image-banner",
+      "settings": {
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "rich-text-1": {
+      "type": "rich-text",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>THE REVIEWS</p>"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Testimonials",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "heading"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "multicolumn": {
+      "type": "multicolumn",
+      "blocks": {
+        "column": {
+          "type": "column",
+          "settings": {
+            "title": "So soft",
+            "text": "<p>“I really love how soft the leather is. It feels and smells like quality.” – John S.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column-1": {
+          "type": "column",
+          "settings": {
+            "title": "Wicked smart",
+            "text": "<p>\"The bag is great. The way it adapts is so clever. I can't live without it.” – Jane K.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column-2": {
+          "type": "column",
+          "settings": {
+            "title": "Elegant",
+            "text": "<p>“Premium quality, as always. I adore the elegant yet simplistic design.” – Anne L.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column",
+        "column-1",
+        "column-2"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "rich-text",
+    "featured-product",
+    "animated_slider_PpVrcn",
+    "image-banner",
+    "rich-text-1",
+    "multicolumn"
+  ]
+}
